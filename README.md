@@ -1,6 +1,6 @@
 # ERP_CAMBIASO_SAP
 
-[![En construcción](https://img.shields.io/badge/En%20construcción-En%20construcción-f59e0b?style=for-the-badge&logoColor=white&labelColor=78350f)](https://github.com/barriagada666-collab)
+[![En construcción](https://img.shields.io/badge/En%20construcci%C3%B3n-En%20construcci%C3%B3n-f59e0b?style=for-the-badge&logoColor=white&labelColor=78350f)](https://github.com/barriagada666-collab)
 
 
 Repositorio asociado al **procesamiento de datos SAP** para Cambiaso. Descripción del proyecto: **"Procesador de datos Sap"**.
